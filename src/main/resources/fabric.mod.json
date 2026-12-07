@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "butterflyknife",
+	"version": "${version}",
+	"name": "Butterfly Knife",
+	"description": "Ein rein kosmetisches Butterfly-Messer im bunten Cartoon-Stil. Rechtsklick klappt es auf und zu. Kein Schaden, keine Spielvorteile.",
+	"authors": ["Butterfly Knife Mod"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.butterflyknife.ButterflyKnifeMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": ">=26.1 <26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
