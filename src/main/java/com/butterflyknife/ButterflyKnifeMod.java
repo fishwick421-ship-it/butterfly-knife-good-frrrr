@@ -1,7 +1,7 @@
 package com.butterflyknife;
 
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -27,7 +27,7 @@ public class ButterflyKnifeMod implements ModInitializer {
 				key,
 				new ButterflyKnifeItem(new Item.Properties().setId(key).stacksTo(1)));
 
-		ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
 				.register(entries -> entries.accept(BUTTERFLY_KNIFE));
 	}
 }
